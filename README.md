@@ -12,7 +12,7 @@
 </p>
 
 <p>
-  <img src="media/typing.gif" width="560" alt="호시노가 타이핑에 맞춰 양팔로 책상을 두드리고 미니 키보드에 불이 켜지는 모습">
+  <img src="media/typing.gif" width="560" alt="호시노와 세리나가 번갈아 등장해 타이핑에 맞춰 양팔로 책상을 두드리고 타수가 올라가는 모습">
 </p>
 
 <p>
