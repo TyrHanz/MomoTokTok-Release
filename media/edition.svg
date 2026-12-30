@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="462" height="36" viewBox="0 0 462 36" role="img" aria-labelledby="title">
+  <title id="title">Windows 10·11 / C#과 .NET Framework / 코드 MIT / 비공식 팬메이드</title>
+  <g font-family="'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="1" y="2" width="149" height="32" rx="7" fill="#e1f3ff"/>
+    <path fill="#0879ce" d="M14 11h6.3v6.3H14Zm7.8 0H28v6.3h-6.2ZM14 18.8h6.3V25H14Zm7.8 0H28V25h-6.2Z"/>
+    <text x="86" y="23" fill="#075996">Windows 10 · 11</text>
+    <rect x="157" y="2" width="94" height="32" rx="7" fill="#eee8ff"/>
+    <text x="204" y="23" fill="#58439c">C# · .NET</text>
+    <rect x="258" y="2" width="86" height="32" rx="7" fill="#ddf7ef"/>
+    <text x="301" y="23" fill="#08634e">코드 MIT</text>
+    <rect x="351" y="2" width="110" height="32" rx="7" fill="#ffe8f1"/>
+    <path fill="#dd4481" d="M372 25c-1.7-1.3-8-5.6-8-10 0-4.6 5.6-5.7 8-1.8 2.4-3.9 8-2.8 8 1.8 0 4.4-6.3 8.7-8 10Z"/>
+    <text x="418" y="23" fill="#a72b62">팬메이드</text>
+  </g>
+</svg>

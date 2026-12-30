@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 246" width="400" height="246" role="img" aria-labelledby="title desc">
+  <title id="title">청휘석을 얻었을 때 수량별 비율</title>
+  <desc id="desc">1개 58.9%, 2개 30%, 3개 10%, 5개 1%, 10개 0.1%. 가로 막대의 오른쪽 끝은 60%입니다.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0.9" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf8ff"/>
+    </linearGradient>
+    <linearGradient id="sky"><stop stop-color="#1c87e9"/><stop offset="1" stop-color="#39caf6"/></linearGradient>
+    <clipPath id="box"><rect x="1" y="1" width="398" height="244" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#box)">
+    <rect width="400" height="246" fill="url(#paper)"/>
+    <path d="M262 0H400V84Z" fill="#e9f6ff"/>
+    <path d="M340 0H400V35Z" fill="#d9effe"/>
+    <path d="M20 58H380" stroke="#d3e6f3"/>
+    <g fill="#163454" font-family="'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+      <g transform="translate(22 15)">
+        <path fill="#138be4" d="M13 0 26 7V21L13 29 0 21V7Z"/>
+        <path fill="#97f7ff" d="M13 2 23 8 13 13 3 8Z"/>
+        <path fill="#42d5f5" d="M2 9 13 14V26L2 20Z"/>
+        <path fill="#1871d8" d="M24 9 13 14V26L24 20Z"/>
+        <path fill="white" d="m13 4 2 7 6 2-6 1-2 7-1-7-7-1 7-2Z"/>
+      </g>
+      <text x="58" y="37" font-size="20" font-weight="750">청휘석 획득 수량</text>
+      <text x="378" y="36" text-anchor="end" font-size="13" font-weight="700" fill="#1964a7">획득했을 때</text>
+      <g transform="translate(0 82)">
+        <text x="59" y="6" text-anchor="end" font-size="16" font-weight="650">1개</text>
+        <rect x="73" y="-6" width="232" height="12" rx="6" fill="#deedf7"/>
+        <rect x="73" y="-6" width="227.747" height="12" rx="6.000" fill="url(#sky)"/>
+        <text x="377" y="6" text-anchor="end" font-weight="700" fill="#0961ac" font-size="17">58.9%</text>
+      </g>
+      <g transform="translate(0 115)">
+        <text x="59" y="6" text-anchor="end" font-size="16" font-weight="650">2개</text>
+        <rect x="73" y="-6" width="232" height="12" rx="6" fill="#deedf7"/>
+        <rect x="73" y="-6" width="116.000" height="12" rx="6.000" fill="url(#sky)"/>
+        <text x="377" y="6" text-anchor="end" font-weight="700" fill="#0961ac" font-size="17">30%</text>
+      </g>
+      <g transform="translate(0 148)">
+        <text x="59" y="6" text-anchor="end" font-size="16" font-weight="650">3개</text>
+        <rect x="73" y="-6" width="232" height="12" rx="6" fill="#deedf7"/>
+        <rect x="73" y="-6" width="38.667" height="12" rx="6.000" fill="url(#sky)"/>
+        <text x="377" y="6" text-anchor="end" font-weight="700" fill="#0961ac" font-size="17">10%</text>
+      </g>
+      <g transform="translate(0 181)">
+        <text x="59" y="6" text-anchor="end" font-size="16" font-weight="650">5개</text>
+        <rect x="73" y="-6" width="232" height="12" rx="6" fill="#deedf7"/>
+        <rect x="73" y="-6" width="3.867" height="12" rx="1.933" fill="#0671bf"/>
+        <text x="377" y="6" text-anchor="end" font-weight="700" fill="#0961ac" font-size="17">1%</text>
+      </g>
+      <g transform="translate(0 214)">
+        <text x="59" y="6" text-anchor="end" font-size="16" font-weight="650">10개</text>
+        <rect x="73" y="-6" width="232" height="12" rx="6" fill="#deedf7"/>
+        <rect x="73" y="-6" width="0.387" height="12" rx="0.193" fill="#0671bf"/>
+        <text x="377" y="6" text-anchor="end" font-weight="700" fill="#0961ac" font-size="17">0.1%</text>
+      </g>
+    </g>
+  </g>
+  <rect x=".8" y=".8" width="398.4" height="244.4" rx="18" fill="none" stroke="#cae5f7" stroke-width="1.6"/>
+</svg>
