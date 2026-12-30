@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="60" viewBox="0 0 288 60" role="img" aria-labelledby="title">
+  <title id="title">Windows용 다운로드</title>
+  <defs>
+    <linearGradient id="blue" x2=".85" y2="1">
+      <stop stop-color="#0b82e8"/>
+      <stop offset="1" stop-color="#0758bc"/>
+    </linearGradient>
+  </defs>
+  <path fill="#143864" opacity=".22" d="M19 7h259q7 0 5 7l-10 39q-1 5-7 5H8q-7 0-5-7l10-39q1-5 6-5Z"/>
+  <path fill="url(#blue)" d="M19 2h258q7 0 5 7l-10 39q-1 5-7 5H7q-7 0-5-7l10-39q1-5 7-5Z"/>
+  <path fill="#38c3ff" opacity=".52" d="M19 2h60L46 53H7q-7 0-5-7L12 7q1-5 7-5Z"/>
+  <path fill="#b8eeff" opacity=".3" d="M82 2h5L54 53h-5Z"/>
+  <path fill="white" d="M28 17h9.5v9.5H28zm11.5 0H49v9.5h-9.5zM28 28.5h9.5V38H28zm11.5 0H49V38h-9.5z"/>
+  <text x="144" y="33.5" fill="white" text-anchor="middle" font-family="Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,sans-serif" font-weight="700" font-size="17.5" letter-spacing="-.45">Windows용 다운로드</text>
+  <path fill="none" stroke="#ffe778" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M247 17v14m-6-6 6 6 6-6m-14 8v4h16v-4"/>
+</svg>
