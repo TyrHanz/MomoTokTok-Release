@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/momotoktok.webp" width="100%" alt="모모톡톡 — 타자 칠 때마다, 옆에서 톡톡! 호시노와 고래 인형이 있는 책상">
+  <img src="media/momotoktok.webp" width="100%" alt="모모톡톡 — 타자 칠 때마다, 옆에서 톡톡! 키보드를 누르면 청휘석이 튀어 오르는 모습">
 </p>
 
 <div align="center">
