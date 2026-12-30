@@ -69,7 +69,7 @@
 </p>
 
 <table width="100%">
-  <thead><tr><th width="120">소속</th><th width="720">등록 학생</th></tr></thead>
+  <thead><tr><th width="120">소속</th><th>등록 학생</th></tr></thead>
   <tbody>
     <tr><td align="center"><img src="media/schools/abydos.svg" width="44" alt="아비도스 로고"><br><strong>아비도스</strong><br><sub>5명</sub></td><td><kbd>노노미</kbd> <kbd>세리카</kbd> <kbd>시로코</kbd> <kbd>아야네</kbd> <kbd>호시노</kbd></td></tr>
     <tr><td align="center"><img src="media/schools/gehenna.svg" width="44" alt="게헨나 로고"><br><strong>게헨나</strong><br><sub>13명</sub></td><td><kbd>무츠키</kbd> <kbd>아루</kbd> <kbd>아카리</kbd> <kbd>이오리</kbd> <kbd>이즈미</kbd> <kbd>주리</kbd> <kbd>준코</kbd> <kbd>치나츠</kbd> <kbd>카요코</kbd> <kbd>하루나</kbd> <kbd>하루카</kbd> <kbd>후우카</kbd> <kbd>히나</kbd></td></tr>
@@ -174,7 +174,7 @@
 원작 업데이트 **2~3회분**을 기본으로 묶고, 학생 수가 적은 구간은 앞뒤 회차와 합쳐 **한 번에 6~10명**씩 소개할 계획이에요. 아래 표는 원작에서 처음 합류한 학생을 기준으로 했어요. 같은 학생의 다른 의상, 복각, 외부 협업 캐릭터는 이번 인원 계산에서 제외했어요.
 
 <table width="100%">
-  <thead><tr><th width="120">출시 목표</th><th width="720">추가 후보</th></tr></thead>
+  <thead><tr><th width="120">출시 목표</th><th>추가 후보</th></tr></thead>
   <tbody>
     <tr><td align="center"><strong>1~2개월</strong><br><sub>6명 · <a href="https://bluearchive.jp/news/newsJump/106">원작 공지</a></sub></td><td><kbd>마시로</kbd> <kbd>이즈나</kbd> <kbd>시즈코</kbd> <kbd>아리스</kbd> <kbd>미도리</kbd> <kbd>모모이</kbd></td></tr>
     <tr><td align="center"><strong>3~4개월</strong><br><sub>6명 · <a href="https://bluearchive.jp/news/newsJump/126">원작 공지</a></sub></td><td><kbd>체리노</kbd> <kbd>노도카</kbd> <kbd>유즈</kbd> <kbd>아즈사</kbd> <kbd>하나코</kbd> <kbd>코하루</kbd></td></tr>
