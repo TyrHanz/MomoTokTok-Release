@@ -168,7 +168,11 @@
 첫해 목표안은 **블루 아카이브 일본판 2주년의 미카까지**예요. 일본판에 처음 등장한 순서로 44명을 여섯 번에 나누면 현재 48명에서 **92명**으로 늘어나요. 시점과 명단은 아직 확정 전이며 제작 상황에 따라 달라질 수 있어요.
 
 <p align="center">
-  <img src="media/year-one.webp" width="100%" alt="모모톡톡 첫해 학생 추가 계획안. 1~4개월 12명, 5~8개월 16명, 9~12개월 16명.">
+  <a href="media/year-one.webp"><picture>
+    <source media="(max-width: 680px)" srcset="media/year-one-mobile.webp">
+    <img src="media/year-one.webp" width="100%" alt="모모톡톡 첫해 학생 출시 계획안. 출시 후 두 달씩 6명, 6명, 9명, 7명, 7명, 9명을 추가해 48명에서 92명으로 늘리는 것이 목표예요. 회차별 후보는 아래 표에서 확인할 수 있어요.">
+  </picture></a><br>
+  <sub>노란 이름은 카드 속 학생이에요. 마지막 카드의 주인공은 실루엣으로 남겨 뒀어요.</sub>
 </p>
 
 원작 업데이트 **2~3회분**을 기본으로 묶고, 학생 수가 적은 구간은 앞뒤 회차와 합쳐 **한 번에 6~10명**씩 소개할 계획이에요. 아래 표는 원작에서 처음 합류한 학생을 기준으로 했어요. 같은 학생의 다른 의상, 복각, 외부 협업 캐릭터는 이번 인원 계산에서 제외했어요.
@@ -190,7 +194,10 @@
 ### 개발 로드맵
 
 <p align="center">
-  <img src="media/roadmap.webp" width="760" alt="모모톡톡 개발 로드맵. 공식 출시 순서대로 업데이트 2~3회분을 묶어 한 번에 6~10명씩 더 자주 추가해요. 해당 학생의 조각을 모아 전용 배경을 해금해요. 키보드와 마우스 입력이 약 1분간 없으면 학생별 대기 동작을 반복하고, 다시 입력하면 바로 반응해요.">
+  <a href="media/roadmap.webp"><picture>
+    <source media="(max-width: 680px)" srcset="media/roadmap-mobile.webp">
+    <img src="media/roadmap.webp" width="100%" alt="모모톡톡 기능 업데이트 계획안. 새 학생 6~10명씩 모집에 추가, 학생 조각으로 전용 배경 해금, 약 1분간 입력이 없을 때 대기 모션 반복. 네루는 실제 모집 화면이며 호시노와 히나는 기획 시안이에요.">
+  </picture></a>
 </p>
 
 #### 01　신규 학생
@@ -224,7 +231,7 @@
     <tr><td align="center">개발 언어</td><td><strong>C#</strong> · .NET Framework · Windows Forms · System.Drawing(GDI+)</td></tr>
     <tr><td align="center">실행 환경</td><td>Windows 10·11 · .NET Framework 4.8 권장 · Windows Raw Input 사용</td></tr>
     <tr><td align="center">디자인 참고</td><td>블루 아카이브의 학생과 학교, Bongo Cat과 Wuwa Tappo의 책상 연출</td></tr>
-    <tr><td align="center">제작 도구</td><td>Claude(책상 UI·타이핑 GIF), NoobAI-XL(고래 베개), ImageGen(대표 배너·안내 그림·로드맵 2종)</td></tr>
+    <tr><td align="center">제작 도구</td><td>Claude(책상 UI·타이핑 GIF), NoobAI-XL(고래 베개), ImageGen(대표 배너·안내 그림), HTML·CSS(로드맵 2종)</td></tr>
     <tr><td align="center">코드·문서</td><td>© 2026 TyR · <a href="notices/LICENSE.txt">MIT</a> · 코드와 자체 작성 문서에 적용</td></tr>
     <tr><td align="center">게임 리소스</td><td>블루 아카이브 관련 권리는 NEXON Games 및 각 권리자에게 있어요. <a href="notices/SOURCES.md">리소스 출처와 권리 안내</a></td></tr>
     <tr><td align="center">글꼴</td><td>경기천년제목 Bold·Medium · 경기도 제공 · 공공누리 제1유형(출처 표시)</td></tr>
