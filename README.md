@@ -115,18 +115,15 @@
 - **설치 후 재시작**　변경 내용을 읽고 원하는 때에 설치하세요. 기존 설정과 수집 기록은 유지돼요.
 - **파일 검증**　앱은 서명된 업데이트 정보와 ZIP의 SHA-256을 확인해요. Windows 실행 파일에는 별도 코드 서명이 없어요. [v1.0.0 검증값](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.0/MomoTokTok-1.0.0-Windows.zip.sha256)
 
-## 개발 로드맵
+<a name="개발-로드맵"></a>
 
-<table width="100%">
-  <thead><tr><th width="122">계획</th><th>준비하는 내용</th></tr></thead>
-  <tbody>
-    <tr><td align="center"><strong>신규 학생</strong></td><td>공식 출시 순서를 따르면서 간격을 줄여요. 공식 업데이트 <strong>2~3회분</strong>을 묶어 한 번에 <strong>6~10명</strong>씩 추가할 계획이에요.</td></tr>
-    <tr><td align="center"><strong>학생별 배경</strong></td><td>해당 학생의 조각을 모아 학생의 개성을 담은 전용 배경을 해금할 수 있게 돼요.</td></tr>
-    <tr><td align="center"><strong>대기 모션</strong></td><td>키보드와 마우스를 <strong>약 1분</strong> 동안 쓰지 않으면 학생별 대기 동작을 반복해요. 다시 입력하면 곧바로 반응해요.</td></tr>
-  </tbody>
-</table>
+<p align="center">
+  <img src="media/roadmap.webp" width="760" alt="모모톡톡 개발 로드맵. 공식 출시 순서대로 업데이트 2~3회분을 묶어 한 번에 6~10명씩 더 자주 추가해요. 해당 학생의 조각을 모아 전용 배경을 해금해요. 키보드와 마우스 입력이 약 1분간 없으면 학생별 대기 동작을 반복하고, 다시 입력하면 바로 반응해요.">
+</p>
 
-세부 내용과 일정은 개발 과정에서 달라질 수 있어요. [배포 버전별 변경 내역](https://github.com/TyrHanz/MomoTokTok-Release/releases)
+<p align="center">
+  <sub>세부 내용과 일정은 개발 과정에서 달라질 수 있어요. · <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases">배포 버전별 변경 내역</a></sub>
+</p>
 
 ## 제작과 라이선스
 
@@ -137,7 +134,7 @@
     <tr><td align="center">개발 언어</td><td><strong>C#</strong> · .NET Framework · Windows Forms · System.Drawing(GDI+)</td></tr>
     <tr><td align="center">실행 환경</td><td>Windows 10·11 · .NET Framework 4.8 권장 · Windows Raw Input 사용</td></tr>
     <tr><td align="center">디자인 참고</td><td>블루 아카이브의 학생과 학교, Bongo Cat과 Wuwa Tappo의 책상 연출</td></tr>
-    <tr><td align="center">제작 도구</td><td>Claude(책상 UI·타이핑 GIF), NoobAI-XL(고래 베개), ImageGen(대표 배너·안내 그림)</td></tr>
+    <tr><td align="center">제작 도구</td><td>Claude(책상 UI·타이핑 GIF), NoobAI-XL(고래 베개), ImageGen(대표 배너·안내 그림·로드맵)</td></tr>
     <tr><td align="center">코드·문서</td><td>© 2026 TyR · <a href="notices/LICENSE.txt">MIT</a> · 코드와 자체 작성 문서에 적용</td></tr>
     <tr><td align="center">게임 리소스</td><td>블루 아카이브 관련 권리는 NEXON Games 및 각 권리자에게 있어요. <a href="notices/SOURCES.md">리소스 출처와 권리 안내</a></td></tr>
     <tr><td align="center">글꼴</td><td>경기천년제목 Bold·Medium · 경기도 제공 · 공공누리 제1유형(출처 표시)</td></tr>
