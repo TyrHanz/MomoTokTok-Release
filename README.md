@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/momotoktok.png" width="100%" alt="모모톡톡 — 타자 칠 때마다, 옆에서 톡톡! 호시노와 고래 인형이 있는 책상">
+  <img src="media/momotoktok.webp" width="100%" alt="모모톡톡 — 타자 칠 때마다, 옆에서 톡톡! 호시노와 고래 인형이 있는 책상">
 </p>
 
 <div align="center">
@@ -8,23 +8,23 @@
 
 <p>
   <strong>모모톡톡</strong>은 <strong>Windows용 데스크톱 펫</strong>이에요.<br>
-  키를 누르거나 클릭하면 바탕화면의 학생도 톡톡!
+  타자와 클릭에 맞춰 학생도 책상을 톡톡!
 </p>
 
 <p>
   <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/latest"><img src="media/download.svg" width="278" alt="Windows용 다운로드"></a><br>
-  <sub>Windows 10·11　·　.NET Framework 4.8 권장　·　<a href="https://github.com/TyrHanz/MomoTokTok-Release/releases">변경 내역</a></sub>
+  <sub>Windows 10·11 · .NET Framework 4.8 권장 · <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases">변경 내역</a></sub>
 </p>
 
 </div>
 
 <p align="center">
-  <img src="media/guide.png" width="100%" alt="첫 학생 선택, 타이핑으로 청휘석 모으기, 10회 모집 순서">
+  <img src="media/guide.webp" width="100%" alt="첫 학생 선택, 타이핑으로 청휘석 모으기, 10회 모집 순서">
 </p>
 
 <p align="center">
   타자 한 번에 <strong>15% 확률</strong>로 청휘석을 얻어요.<br>
-  <strong>청휘석 1,200개</strong>로 <strong>10회 뽑기</strong>에 도전해 보세요!
+  <strong>청휘석 1,200개</strong>로 <strong>10회 뽑기</strong>에 도전하세요!
 </p>
 
 ---
