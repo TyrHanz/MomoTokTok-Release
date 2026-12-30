@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="68" viewBox="0 0 360 68" role="img">
+  <title>04 · 타이핑 기록</title>
+  <defs>
+    <linearGradient id="t" x2=".7" y2="1"><stop stop-color="#fa90c2"/><stop offset="1" stop-color="#b53893"/></linearGradient>
+    <linearGradient id="p"><stop stop-color="#fa90c2" stop-opacity=".18"/><stop offset=".64" stop-color="#fff"/><stop offset="1" stop-color="#fa90c2" stop-opacity=".18"/></linearGradient>
+    <clipPath id="edge"><rect x="2" y="2" width="356" height="60" rx="14"/></clipPath>
+  </defs>
+  <rect x="2" y="6" width="356" height="60" rx="14" fill="#b53893" opacity=".23"/>
+  <g clip-path="url(#edge)">
+    <rect width="360" height="64" fill="white"/><rect width="360" height="64" fill="url(#p)"/>
+    <path d="M0 0H77L53 64H0Z" fill="url(#t)"/>
+    <path d="M81 0h4L61 64h-4zm230 0h8l-24 64h-8zm15 0h37v64h-61z" fill="#fa90c2" opacity=".16"/>
+    <g transform="translate(18 16)" fill="none" stroke="white" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 27h26M6 21v-6m9 6V6m9 15V11" stroke-width="4"/></g>
+    <g font-family="Segoe UI, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-weight="800">
+      <text x="84" y="40" font-size="21" font-style="italic" fill="#b53893">04</text>
+      <text x="121" y="41" font-size="24" letter-spacing="-1.2" fill="#142b52">타이핑 기록</text>
+    </g>
+    <path d="m327 25 7 7-7 7" fill="none" stroke="#b53893" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="2" y="2" width="356" height="60" rx="14" fill="none" stroke="#b53893" stroke-opacity=".23" stroke-width="1.6"/>
+</svg>
