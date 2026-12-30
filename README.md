@@ -69,7 +69,7 @@
 </p>
 
 <table width="100%">
-  <thead><tr><th width="116">소속</th><th>등록 학생</th></tr></thead>
+  <thead><tr><th width="120">소속</th><th width="720">등록 학생</th></tr></thead>
   <tbody>
     <tr><td align="center"><img src="media/schools/abydos.svg" width="44" alt="아비도스 로고"><br><strong>아비도스</strong><br><sub>5명</sub></td><td><kbd>노노미</kbd> <kbd>세리카</kbd> <kbd>시로코</kbd> <kbd>아야네</kbd> <kbd>호시노</kbd></td></tr>
     <tr><td align="center"><img src="media/schools/gehenna.svg" width="44" alt="게헨나 로고"><br><strong>게헨나</strong><br><sub>13명</sub></td><td><kbd>무츠키</kbd> <kbd>아루</kbd> <kbd>아카리</kbd> <kbd>이오리</kbd> <kbd>이즈미</kbd> <kbd>주리</kbd> <kbd>준코</kbd> <kbd>치나츠</kbd> <kbd>카요코</kbd> <kbd>하루나</kbd> <kbd>하루카</kbd> <kbd>후우카</kbd> <kbd>히나</kbd></td></tr>
@@ -132,12 +132,15 @@
   <a href="media/typing-gems.png"><img src="media/typing-gems.png" width="48%" alt="청휘석 탭에서 오늘과 누적 타이핑 획득량, 보유량, 최근 7일 획득 내역을 보는 예시"></a>
 </p>
 
-| 탭 | 확인할 수 있는 기록 |
-|:---:|---|
-| **요약** | 오늘과 최근 7일의 타수, 시간대별 활동, 양손 사용 비율을 보여줘요. |
-| **달력** | 최근 20주 중 하루를 고르면 전날과 지난주 같은 요일의 타수를 비교할 수 있어요. |
-| **기록부** | 타이핑 랭크와 다음 목표를 확인하고, 달성한 단계의 보상을 받을 수 있어요. |
-| **청휘석** | 오늘과 누적 타이핑 획득량, 최근 7일 내역, 현재 잔액을 보여줘요. 첫 지급분·기록부 보상·조각 전환분은 타이핑 획득량에서 제외해요. |
+<table width="100%">
+  <thead><tr><th width="92">탭</th><th>확인할 수 있는 기록</th></tr></thead>
+  <tbody>
+    <tr><td align="center"><strong>요약</strong></td><td>오늘과 최근 7일의 타수, 시간대별 활동, 양손 사용 비율을 보여줘요.</td></tr>
+    <tr><td align="center"><strong>달력</strong></td><td>최근 20주 중 하루를 고르면 전날과 지난주 같은 요일의 타수를 비교할 수 있어요.</td></tr>
+    <tr><td align="center"><strong>기록부</strong></td><td>타이핑 랭크와 다음 목표를 확인하고, 달성한 단계의 보상을 받을 수 있어요.</td></tr>
+    <tr><td align="center"><strong>청휘석</strong></td><td>오늘과 누적 타이핑 획득량, 최근 7일 내역, 현재 잔액을 보여줘요. 첫 지급분·기록부 보상·조각 전환분은 타이핑 획득량에서 제외해요.</td></tr>
+  </tbody>
+</table>
 
 **100타부터 1,000만 타까지 60단계**가 있어요. 청휘석 보상은 단계당 100개로 시작해 5단계마다 100개씩 늘어요. 모든 단계를 달성하면 청휘석 **39,000개**, **10회 모집권 15장**, **학생 선택권 5장**을 받을 수 있어요. 선택권은 **캐릭터 선택 → 학생 선택권**에서 등급과 관계없이 원하는 미해금 학생에게 사용해요.
 
@@ -170,16 +173,19 @@
 
 원작 업데이트 **2~3회분**을 기본으로 묶고, 학생 수가 적은 구간은 앞뒤 회차와 합쳐 **한 번에 6~10명**씩 소개할 계획이에요. 아래 표는 원작에서 처음 합류한 학생을 기준으로 했어요. 같은 학생의 다른 의상, 복각, 외부 협업 캐릭터는 이번 인원 계산에서 제외했어요.
 
-| 시점 | 추가 후보 | 인원 |
-|:---:|---|:---:|
-| **1~2개월** | [마시로](https://bluearchive.jp/news/newsJump/106), [이즈나, 시즈코](https://bluearchive.jp/news/newsJump/110), [아리스](https://bluearchive.jp/news/newsJump/117), [미도리, 모모이](https://bluearchive.jp/news/newsJump/122) | 6명 |
-| **3~4개월** | [체리노, 노도카](https://bluearchive.jp/news/newsJump/126), 유즈, [아즈사, 하나코](https://bluearchive.jp/news/newsJump/129), 코하루 | 6명 |
-| **5~6개월** | 키리노, [나츠, 마리](https://bluearchive.jp/news/newsJump/160), 아코, 토모에, [와카모](https://bluearchive.jp/news/newsJump/185), [후부키](https://bluearchive.jp/news/newsJump/183), 세나, 치히로 | 9명 |
-| **7~8개월** | [미모리](https://bluearchive.jp/news/newsJump/188), [우이, 히나타](https://bluearchive.jp/news/newsJump/192), 마리나, 미야코, 사키, 미유 | 7명 |
-| **9~10개월** | 이로하, 카에데, 미치루, 츠쿠요, 미사키, 히요리, [아츠코](https://bluearchive.jp/news/newsJump/219) | 7명 |
-| **11~12개월** | [사오리](https://bluearchive.jp/news/newsJump/236), 모에, 카즈사, 코코나, 노아, 히마리, 시구레, 미네, [미카](https://bluearchive.jp/news/newsJump/282) | 9명 |
+<table width="100%">
+  <thead><tr><th width="120">출시 목표</th><th width="720">추가 후보</th></tr></thead>
+  <tbody>
+    <tr><td align="center"><strong>1~2개월</strong><br><sub>6명 · <a href="https://bluearchive.jp/news/newsJump/106">원작 공지</a></sub></td><td><kbd>마시로</kbd> <kbd>이즈나</kbd> <kbd>시즈코</kbd> <kbd>아리스</kbd> <kbd>미도리</kbd> <kbd>모모이</kbd></td></tr>
+    <tr><td align="center"><strong>3~4개월</strong><br><sub>6명 · <a href="https://bluearchive.jp/news/newsJump/126">원작 공지</a></sub></td><td><kbd>체리노</kbd> <kbd>노도카</kbd> <kbd>유즈</kbd> <kbd>아즈사</kbd> <kbd>하나코</kbd> <kbd>코하루</kbd></td></tr>
+    <tr><td align="center"><strong>5~6개월</strong><br><sub>9명 · <a href="https://bluearchive.jp/news/newsJump/185">원작 공지</a></sub></td><td><kbd>키리노</kbd> <kbd>나츠</kbd> <kbd>마리</kbd> <kbd>아코</kbd> <kbd>토모에</kbd> <kbd>와카모</kbd> <kbd>후부키</kbd> <kbd>세나</kbd> <kbd>치히로</kbd></td></tr>
+    <tr><td align="center"><strong>7~8개월</strong><br><sub>7명 · <a href="https://bluearchive.jp/news/newsJump/192">원작 공지</a></sub></td><td><kbd>미모리</kbd> <kbd>우이</kbd> <kbd>히나타</kbd> <kbd>마리나</kbd> <kbd>미야코</kbd> <kbd>사키</kbd> <kbd>미유</kbd></td></tr>
+    <tr><td align="center"><strong>9~10개월</strong><br><sub>7명 · <a href="https://bluearchive.jp/news/newsJump/219">원작 공지</a></sub></td><td><kbd>이로하</kbd> <kbd>카에데</kbd> <kbd>미치루</kbd> <kbd>츠쿠요</kbd> <kbd>미사키</kbd> <kbd>히요리</kbd> <kbd>아츠코</kbd></td></tr>
+    <tr><td align="center"><strong>11~12개월</strong><br><sub>9명 · <a href="https://bluearchive.jp/news/newsJump/282">원작 공지</a></sub></td><td><kbd>사오리</kbd> <kbd>모에</kbd> <kbd>카즈사</kbd> <kbd>코코나</kbd> <kbd>노아</kbd> <kbd>히마리</kbd> <kbd>시구레</kbd> <kbd>미네</kbd> <kbd>미카</kbd></td></tr>
+  </tbody>
+</table>
 
-<sub>개월 수는 모모톡톡 출시 후 기준이에요. 이름에 연결된 링크는 원작 일본판 공지예요. · <a href="https://bluearchive.wiki/wiki/Characters">원작 학생별 출시일</a> · <a href="https://bluearchive.wiki/wiki/Banner_List">일본판 모집 이력</a></sub>
+<sub>개월 수는 모모톡톡 출시일 기준이며, 각 회차에 일본판 대표 공지를 연결했어요. · <a href="https://bluearchive.wiki/wiki/Characters">원작 학생별 출시일</a> · <a href="https://bluearchive.wiki/wiki/Banner_List">일본판 모집 이력</a></sub>
 
 ### 개발 로드맵
 
