@@ -37,7 +37,7 @@
 **모모톡톡**을 켜면 바탕화면 한쪽에 학생과 작은 책상이 나타나요. 이름 속 ‘톡톡’처럼, 내가 타자를 치면 학생도 옆에서 책상을 두드려요.
 
 <p align="center">
-  <img src="media/typing.gif" width="560" alt="호시노와 세리나가 번갈아 등장해 타이핑에 맞춰 양팔로 책상을 두드리고 타수가 올라가는 모습">
+  <img src="media/typing.gif" width="640" alt="모모톡톡 v1.0.1에서 호시노와 세리나가 키 입력에 맞춰 양손으로 타이핑하고, 타수와 청휘석 획득량이 표시되는 모습">
 </p>
 
 키를 누르면 화면 속 키보드에 불이 들어오고, 누른 키의 위치에 따라 왼팔과 오른팔이 따로 움직여요. 마우스를 클릭할 때도 반응해요. **일반 설정 → 마우스 동작**에서 학생을 끌어서 옮기거나, 학생 뒤의 창을 바로 클릭하도록 바꿀 수 있어요.
@@ -80,8 +80,6 @@
     <tr><td align="center"><img src="media/schools/schale.svg" width="44" alt="샬레 로고"><br><strong>샬레</strong><br><sub>2명</sub></td><td><kbd>아로나</kbd> <kbd>프라나</kbd></td></tr>
   </tbody>
 </table>
-
-[48명 전체 보기](media/roster.png) · [호시노와 세리나 소개 그림](media/intro.png)
 
 <a name="청휘석과-학생-모집"></a>
 
@@ -231,7 +229,7 @@
     <tr><td align="center">개발 언어</td><td><strong>C#</strong> · .NET Framework · Windows Forms · System.Drawing(GDI+)</td></tr>
     <tr><td align="center">실행 환경</td><td>Windows 10·11 · .NET Framework 4.8 권장 · Windows Raw Input 사용</td></tr>
     <tr><td align="center">디자인 참고</td><td>블루 아카이브의 학생과 학교, Bongo Cat과 Wuwa Tappo의 책상 연출</td></tr>
-    <tr><td align="center">제작 도구</td><td>Claude(책상 UI·타이핑 GIF), NoobAI-XL(고래 베개), ImageGen(대표 배너·안내 그림), HTML·CSS(로드맵 2종)</td></tr>
+    <tr><td align="center">제작 도구</td><td>Claude(책상 UI), NoobAI-XL(고래 베개), ImageGen(대표 배너·안내 그림), HTML·CSS(로드맵 2종), 모모톡톡 v1.0.1 화면 녹화(타이핑 GIF)</td></tr>
     <tr><td align="center">코드·문서</td><td>© 2026 TyR · <a href="notices/LICENSE.txt">MIT</a> · 코드와 자체 작성 문서에 적용</td></tr>
     <tr><td align="center">게임 리소스</td><td>블루 아카이브 관련 권리는 NEXON Games 및 각 권리자에게 있어요. <a href="notices/SOURCES.md">리소스 출처와 권리 안내</a></td></tr>
     <tr><td align="center">글꼴</td><td>경기천년제목 Bold·Medium · 경기도 제공 · 공공누리 제1유형(출처 표시)</td></tr>
