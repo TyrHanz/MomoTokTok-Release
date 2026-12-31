@@ -63,11 +63,6 @@
 
 학생마다 머리 모양과 헤일로, 옷과 소품을 작은 책상에 맞춰 그렸어요. 기본 자세와 왼손·오른손·양손을 내린 자세까지 한 명당 네 가지 모습으로 움직여요. 호시노 옆에는 고래 베개가, 네루 옆에는 아케이드 스틱이 놓여 있어요. **캐릭터 선택**에서 전체·보유·미해금으로 나눠 볼 수 있어요.
 
-<p align="center">
-  <a href="media/desktop.png"><img src="media/desktop.png" width="47%" alt="네루의 책상과 아케이드 스틱 옆에 표시된 청휘석 +5"></a>
-  <a href="media/students.png"><img src="media/students.png" width="49%" alt="노노미와 조각 50개를 모아 해금할 수 있는 세리카"></a>
-</p>
-
 <table width="100%">
   <thead><tr><th width="120">소속</th><th>등록 학생</th></tr></thead>
   <tbody>
