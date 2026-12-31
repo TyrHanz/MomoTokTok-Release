@@ -19,3 +19,8 @@
 경기천년제목 Bold 및 Medium의 출처는 경기도이며 공공누리 제1유형에 따라 출처를 표시합니다.
 
 권리자께서 수정이나 삭제를 요청하실 경우 배포 저장소를 통해 알려 주세요.
+
+## 설치 구성 요소
+
+- 설치 EXE는 NSIS로 생성했습니다. [NSIS 프로젝트](https://nsis.sourceforge.io/)의 설치 프로그램 엔진을 사용합니다.
+- 설치 EXE에 포함된 [.NET Framework 4.8 오프라인 런타임](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48)은 Microsoft Corporation의 원본 재배포 파일입니다. 원본 디지털 서명을 확인해 포함하며 필요한 PC에서만 실행합니다.

@@ -7,8 +7,8 @@
 **블루 아카이브 학생 47명과 함께 타자 치는 Windows 데스크톱 펫**
 
 <p>
-  <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.1/MomoTokTok-1.0.1-Windows.zip"><img src="media/download.svg" width="278" alt="모모톡톡 v1.0.1 Windows ZIP 바로 다운로드"></a><br>
-  <sub><strong>v1.0.1</strong> · 59.4 MiB · 설치 없이 실행 · <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/latest">최신 릴리즈</a></sub>
+  <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.0/MomoTokTok-1.0.0-Setup.exe"><img src="media/download.svg" width="278" alt="모모톡톡 v1.0.0 Windows 설치 파일 다운로드"></a><br>
+  <sub><strong>v1.0.0</strong> · 필수 구성 요소 포함 · Windows 설치본 · <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/latest">최신 릴리즈</a></sub>
 </p>
 
 <p>
@@ -37,7 +37,7 @@
 **모모톡톡**을 켜면 바탕화면 한쪽에 학생과 작은 책상이 나타나요. 이름 속 ‘톡톡’처럼, 내가 타자를 치면 학생도 옆에서 책상을 두드려요.
 
 <p align="center">
-  <img src="media/typing.gif" width="640" alt="모모톡톡 v1.0.1에서 호시노와 세리나가 키 입력에 맞춰 양손으로 타이핑하고, 타수와 청휘석 획득량이 표시되는 모습">
+  <img src="media/typing.gif" width="640" alt="모모톡톡 v1.0.0에서 호시노와 세리나가 키 입력에 맞춰 양손으로 타이핑하고, 타수와 청휘석 획득량이 표시되는 모습">
 </p>
 
 키를 누르면 화면 속 키보드에 불이 들어오고, 누른 키의 위치에 따라 왼팔과 오른팔이 따로 움직여요. 마우스를 클릭할 때도 반응해요. **일반 설정 → 마우스 동작**에서 학생을 끌어서 옮기거나, 학생 뒤의 창을 바로 클릭하도록 바꿀 수 있어요.
@@ -147,13 +147,17 @@
 
 ## 설치 방법
 
-**Windows 10·11**에서 사용할 수 있어요. .NET Framework 4.8을 권장해요.
+**Windows 10(버전 1607 이상)·11의 Intel/AMD PC**에서 사용할 수 있어요. **설치 파일에 필요한 .NET Framework 4.8 오프라인 구성 요소가 포함돼요.** 이미 설치된 PC는 건너뛰고, 없는 경우에만 관리자 승인을 받아 설치해요.
 
-1. [Windows용 ZIP 내려받기](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.1/MomoTokTok-1.0.1-Windows.zip)를 눌러요. GitHub 계정은 필요 없어요.
-2. 받은 파일을 우클릭한 뒤 **압축 풀기**를 선택해요. 문서 폴더처럼 내 계정이 파일을 저장할 수 있는 곳에 폴더째 풀어 주세요.
-3. 압축을 푼 폴더에서 `MomoTokTok.exe`를 실행해요. 실행 파일과 그림이 들어 있는 폴더를 함께 두세요.
+1. [Windows 설치 파일 내려받기](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.0/MomoTokTok-1.0.0-Setup.exe)를 눌러요. GitHub 계정은 필요 없어요.
+2. 실행 중인 이전 모모톡톡을 종료한 뒤 **`MomoTokTok-1.0.0-Setup.exe`**를 실행해요. 학생·이미지·글꼴을 함께 설치해요. 필요한 경우 .NET 설치와 재부팅 안내를 따라 주세요.
+3. 설치를 마치면 **시작 메뉴 → 모모톡톡**에서 실행해요. 기본 설치 위치는 `%LOCALAPPDATA%\Programs\MomoTokTok`이에요.
 4. 처음 실행하면 다섯 장의 **사용 가이드**가 열려요. 좌우로 넘기거나 아래 점을 눌러 이동해요. 가이드를 마치거나 건너뛴 뒤 **캐릭터 선택**에서 아로나와 함께할 학생을 한 명 더 고르세요.
 5. 키보드를 눌러 보세요. 학생이 양팔을 움직이고 책상 위 타수가 올라가면 준비가 끝났어요.
+
+> **이전 알파·1.0.1 사용자:** 정식 배포 번호를 **1.0.0**으로 정리했어요. 기존 앱을 종료한 뒤 설치 파일을 직접 실행하세요. 기존 저장 데이터는 삭제하지 않아요. 옛 버전 기록이 원래 실행 폴더에만 남아 있다면 먼저 보관하고 그 폴더를 설치 위치로 선택하세요.
+
+휴대용 실행이 필요하면 [Windows ZIP](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.0/MomoTokTok-1.0.0-Windows.zip)을 받아 **압축을 모두 풀고** 실행하세요. ZIP은 .NET 4.8 이상이 필요하며, `MomoTokTok.exe.config`와 `skins`·`resources` 폴더를 함께 두어야 해요. GitHub의 **Source code (zip/tar.gz)**는 안내 자료이며 프로그램 설치 파일이 아니에요.
 
 가이드에서 타수 전환, 캐릭터 선택, 청휘석 획득 확률, 모집 봉투, 기록부와 설정을 직접 눌러 보세요. 체험 중에는 청휘석이나 모집권이 사용되지 않아요. **☰ → 일반 설정 → 사용 가이드**에서 언제든 다시 열 수 있어요.
 
@@ -223,7 +227,7 @@
 
 - **업데이트 확인**　앱을 켤 때와 이후 6시간마다 GitHub에서 새 버전을 확인해요. **일반 설정 → 업데이트 확인**에서 직접 확인하거나 자동 확인을 끌 수 있어요.
 - **설치 후 재시작**　변경 내용을 읽고 원하는 때에 설치하세요. 기존 설정과 수집 기록은 유지돼요.
-- **파일 검증**　앱은 서명된 업데이트 정보와 ZIP의 SHA-256을 확인해요. Windows 실행 파일에는 별도 코드 서명이 없어요. [v1.0.1 검증값](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.1/MomoTokTok-1.0.1-Windows.zip.sha256)
+- **파일 검증**　앱은 서명된 업데이트 정보와 ZIP의 SHA-256을 확인해요. Windows 실행 파일에는 별도 코드 서명이 없어요. [설치본 SHA-256](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.0/MomoTokTok-1.0.0-Setup.exe.sha256) · [ZIP SHA-256](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.0/MomoTokTok-1.0.0-Windows.zip.sha256)
 
 [최신 버전 받기](https://github.com/TyrHanz/MomoTokTok-Release/releases/latest) · [버전별 변경 내역](https://github.com/TyrHanz/MomoTokTok-Release/releases)
 
@@ -236,7 +240,7 @@
     <tr><td align="center">개발 언어</td><td><strong>C#</strong> · .NET Framework · Windows Forms · System.Drawing(GDI+)</td></tr>
     <tr><td align="center">실행 환경</td><td>Windows 10·11 · .NET Framework 4.8 권장 · Windows Raw Input 사용</td></tr>
     <tr><td align="center">디자인 참고</td><td>블루 아카이브의 학생과 학교, Bongo Cat과 Wuwa Tappo의 책상 연출</td></tr>
-    <tr><td align="center">제작 도구</td><td>Claude(책상 UI), NoobAI-XL(고래 베개), ImageGen(대표 배너·안내 그림), HTML·CSS(로드맵 2종), 모모톡톡 v1.0.1 화면 녹화(타이핑 GIF)</td></tr>
+    <tr><td align="center">제작 도구</td><td>Claude(책상 UI), NoobAI-XL(고래 베개), ImageGen(대표 배너·안내 그림), HTML·CSS(로드맵 2종), 모모톡톡 v1.0.0 화면 녹화(타이핑 GIF)</td></tr>
     <tr><td align="center">코드·문서</td><td>© 2026 TyR · <a href="notices/LICENSE.txt">MIT</a> · 코드와 자체 작성 문서에 적용</td></tr>
     <tr><td align="center">게임 리소스</td><td>블루 아카이브 관련 권리는 NEXON Games 및 각 권리자에게 있어요. <a href="notices/SOURCES.md">리소스 출처와 권리 안내</a></td></tr>
     <tr><td align="center">글꼴</td><td>경기천년제목 Bold·Medium · 경기도 제공 · 공공누리 제1유형(출처 표시)</td></tr>
