@@ -7,8 +7,8 @@
 **블루 아카이브 학생 46명과 함께 타자 치는 Windows 데스크톱 펫**
 
 <p>
-  <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.2/MomoTokTok-1.0.2-Setup.exe"><img src="media/download.svg" width="278" alt="모모톡톡 v1.0.2 Windows 설치 파일 다운로드"></a><br>
-  <sub><strong>v1.0.2</strong> · 필수 구성 요소 포함 · Windows 설치본 · <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/latest">최신 릴리즈</a> · <a href="#새-버전-받기">업데이트 방법</a></sub>
+  <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.3/MomoTokTok-1.0.3-Setup.exe"><img src="media/download.svg" width="278" alt="모모톡톡 v1.0.3 Windows 설치 파일 다운로드"></a><br>
+  <sub><strong>v1.0.3</strong> · 필수 구성 요소 포함 · Windows 설치본 · <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/latest">최신 릴리즈</a> · <a href="#새-버전-받기">업데이트 방법</a></sub>
 </p>
 
 <p>
@@ -149,13 +149,13 @@
 
 **Windows 10(버전 1607 이상)·11의 Intel/AMD PC**에서 사용할 수 있어요. **설치 파일에 필요한 .NET Framework 4.8 오프라인 구성 요소가 포함돼요.** 이미 설치된 PC는 건너뛰고, 없는 경우에만 관리자 승인을 받아 설치해요.
 
-1. [Windows 설치 파일 내려받기](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.2/MomoTokTok-1.0.2-Setup.exe)를 눌러요. GitHub 계정은 필요 없어요.
-2. 실행 중인 이전 모모톡톡을 종료한 뒤 **`MomoTokTok-1.0.2-Setup.exe`**를 실행해요. 학생·이미지·글꼴을 함께 설치해요. 필요한 경우 .NET 설치와 재부팅 안내를 따라 주세요.
+1. [Windows 설치 파일 내려받기](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.3/MomoTokTok-1.0.3-Setup.exe)를 눌러요. GitHub 계정은 필요 없어요.
+2. 실행 중인 이전 모모톡톡을 종료한 뒤 **`MomoTokTok-1.0.3-Setup.exe`**를 실행해요. 학생·이미지·글꼴을 함께 설치해요. 필요한 경우 .NET 설치와 재부팅 안내를 따라 주세요.
 3. 설치를 마치면 **시작 메뉴 → 모모톡톡**에서 실행해요. 기본 설치 위치는 `%LOCALAPPDATA%\Programs\MomoTokTok`이에요.
 4. 처음 실행하면 다섯 장의 **사용 가이드**가 열려요. 좌우로 넘기거나 아래 점을 눌러 이동해요. 가이드를 마치거나 건너뛴 뒤 **캐릭터 선택**에서 학생 선택권으로 아로나와 함께할 학생을 한 명 더 고르세요.
 5. 키보드를 눌러 보세요. 학생이 양팔을 움직이고 책상 위 타수가 올라가면 준비가 끝났어요.
 
-휴대용 실행이 필요하면 [Windows ZIP](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.2/MomoTokTok-1.0.2-Windows.zip)을 받아 **압축을 모두 풀고** 실행하세요. ZIP은 .NET 4.8 이상이 필요하며, `MomoTokTok.exe.config`와 `skins`·`resources` 폴더를 함께 두어야 해요. GitHub의 **Source code (zip/tar.gz)**는 안내 자료이며 프로그램 설치 파일이 아니에요.
+휴대용 실행이 필요하면 [Windows ZIP](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.3/MomoTokTok-1.0.3-Windows.zip)을 받아 **압축을 모두 풀고** 실행하세요. ZIP은 .NET 4.8 이상이 필요하며, `MomoTokTok.exe.config`와 `skins`·`resources` 폴더를 함께 두어야 해요. GitHub의 **Source code (zip/tar.gz)**는 안내 자료이며 프로그램 설치 파일이 아니에요.
 
 가이드에서 타수 전환, 캐릭터 선택, 청휘석 획득 확률, 모집 봉투, 기록부와 설정을 직접 눌러 보세요. 체험 중에는 청휘석이나 모집권이 사용되지 않아요. **☰ → 일반 설정 → 사용 가이드**에서 언제든 다시 열 수 있어요.
 
@@ -179,17 +179,19 @@
 1. **업데이트**를 눌러 새 버전과 변경 내용을 확인해요.
 2. **다운로드**를 누르고 파일 검증이 끝나면 **설치 후 재시작**을 선택해요. 설정과 타이핑 기록, 보유 학생과 청휘석은 그대로 유지돼요.
 
-**v1.0.2부터는** 새 버전이 있을 때 책상 위 ☰에 **빨간 느낌표**가 표시돼요. 말풍선이 사라져도 느낌표를 누르면 변경 내용을 바로 볼 수 있어요. 학생이나 작업 표시줄의 모모톡톡 트레이 아이콘을 우클릭해도 업데이트 메뉴를 열 수 있어요.
+**v1.0.2**에서는 책상 위 ☰의 **빨간 느낌표**를 누르면 변경 내용과 다운로드 버튼이 보여요.
+
+**v1.0.3**에서 다음 업데이트를 찾으면 ☰에 **테마 색상의 화살표**가 떠요. 펫 크기가 50%나 75%일 때와 트레이에서는 작은 점으로 보여요. 말풍선이 사라져도 책상 위 표시를 누르면 변경 내용을 확인할 수 있어요. 학생이나 트레이 아이콘을 우클릭해도 업데이트 메뉴를 열 수 있어요.
 
 <p align="center">
-  <img src="media/update-alert.png" width="384" alt="1.0.2부터 새 버전이 있을 때 나타나는 말풍선과 책상 메뉴의 빨간 느낌표">
+  <img src="media/update-alert.png" width="384" alt="1.0.3에서 새 버전을 발견했을 때 나타나는 한 줄 말풍선과 책상 메뉴의 화살표">
 </p>
 
 **자동 업데이트 확인**은 기본으로 켜져 있어요. 앱 실행 약 11초 뒤에 처음 확인하고, 이후 6시간마다 GitHub에서 새 버전을 확인해요. **일반 설정**에서 자동 확인을 끌 수 있어요. 다운로드와 설치는 직접 선택할 때만 진행돼요.
 
-> **앱이 실행되지 않거나 업데이트가 안 될 때**　알파 버전, 초기 v1.0.0 또는 v1.0.1을 쓰고 있다면 앱을 종료한 뒤 [v1.0.2 설치 파일](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.2/MomoTokTok-1.0.2-Setup.exe)을 실행하세요. 기존 저장 데이터는 삭제하지 마세요. 기록이 예전 실행 폴더에만 남아 있다면 그 폴더를 먼저 백업한 뒤 같은 위치에 설치하세요.
+> **앱이 실행되지 않거나 업데이트가 안 될 때**　알파 버전, 초기 v1.0.0 또는 v1.0.1을 쓰고 있다면 앱을 종료한 뒤 [v1.0.3 설치 파일](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.3/MomoTokTok-1.0.3-Setup.exe)을 실행하세요. 기존 저장 데이터는 삭제하지 마세요. 기록이 예전 실행 폴더에만 남아 있다면 그 폴더를 먼저 백업한 뒤 같은 위치에 설치하세요.
 
-**파일 검증**　앱은 서명된 업데이트 정보와 ZIP의 SHA-256을 확인해요. Windows 실행 파일에는 별도 코드 서명이 없어요. [설치본 SHA-256](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.2/MomoTokTok-1.0.2-Setup.exe.sha256) · [ZIP SHA-256](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.2/MomoTokTok-1.0.2-Windows.zip.sha256)
+**파일 검증**　앱은 서명된 업데이트 정보와 ZIP의 SHA-256을 확인해요. Windows 실행 파일에는 별도 코드 서명이 없어요. [설치본 SHA-256](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.3/MomoTokTok-1.0.3-Setup.exe.sha256) · [ZIP SHA-256](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.3/MomoTokTok-1.0.3-Windows.zip.sha256)
 
 [최신 버전 받기](https://github.com/TyrHanz/MomoTokTok-Release/releases/latest) · [버전별 변경 내역](https://github.com/TyrHanz/MomoTokTok-Release/releases)
 
@@ -253,7 +255,7 @@
     <tr><td align="center">개발 언어</td><td><strong>C#</strong> · .NET Framework · Windows Forms · System.Drawing(GDI+)</td></tr>
     <tr><td align="center">실행 환경</td><td>Windows 10·11 · .NET Framework 4.8 이상 필수 (설치본에 포함) · Windows Raw Input 사용</td></tr>
     <tr><td align="center">디자인 참고</td><td>블루 아카이브의 학생과 학교, Bongo Cat과 Wuwa Tappo의 책상 연출</td></tr>
-    <tr><td align="center">제작 도구</td><td>Claude(책상 UI), NoobAI-XL(고래 베개), ImageGen(대표 배너·안내 그림), HTML·CSS(로드맵 2종), 모모톡톡 v1.0.0 화면 녹화(타이핑 GIF)</td></tr>
+    <tr><td align="center">제작 도구</td><td>Claude(책상 UI), NoobAI-XL(이전 고래 베개), ImageGen(대표 배너·안내 그림), HTML·CSS(로드맵 2종), 모모톡톡 v1.0.0 화면 녹화(타이핑 GIF)</td></tr>
     <tr><td align="center">코드·문서</td><td>© 2026 TyR · <a href="notices/LICENSE.txt">MIT</a> · 코드와 자체 작성 문서에 적용</td></tr>
     <tr><td align="center">게임 리소스</td><td>블루 아카이브 관련 권리는 NEXON Games 및 각 권리자에게 있어요. <a href="notices/SOURCES.md">리소스 출처와 권리 안내</a></td></tr>
     <tr><td align="center">글꼴</td><td>경기천년제목 Bold·Medium · 경기도 제공 · 공공누리 제1유형(출처 표시)</td></tr>
