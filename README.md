@@ -4,7 +4,7 @@
 
 <div align="center">
 
-**블루 아카이브 학생 47명과 함께 타자 치는 Windows 데스크톱 펫**
+**블루 아카이브 학생 46명과 함께 타자 치는 Windows 데스크톱 펫**
 
 <p>
   <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.0/MomoTokTok-1.0.0-Setup.exe"><img src="media/download.svg" width="278" alt="모모톡톡 v1.0.0 Windows 설치 파일 다운로드"></a><br>
@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="#프로그램-소개"><img src="media/contents/about.svg" width="48%" alt="01 프로그램 소개"></a>
-  <a href="#2-등록-학생-47명"><img src="media/contents/students.svg" width="48%" alt="02 등록 학생 47명"></a><br>
+  <a href="#2-등록-학생-46명"><img src="media/contents/students.svg" width="48%" alt="02 등록 학생 46명"></a><br>
   <a href="#3-학생-모집-안내"><img src="media/contents/recruit.svg" width="48%" alt="03 학생 모집 안내"></a>
   <a href="#4-타이핑-기록"><img src="media/contents/records.svg" width="48%" alt="04 타이핑 기록"></a><br>
   <a href="#설치-방법"><img src="media/contents/install.svg" width="48%" alt="05 설치 방법"></a>
@@ -55,11 +55,11 @@
 
 **일반 설정**에서 매일 보유 학생 중 한 명을 무작위로 고르거나 책상을 좌우로 뒤집을 수 있어요. 양손을 번갈아 움직이거나 전체 화면에서 자동으로 숨기는 옵션도 있어요. 화면 상단에서 **작게·보통·크게** 중 하나를 고르면 창과 글자 크기가 함께 바뀌어요.
 
-<a name="학생-47명"></a>
+<a name="학생-46명"></a>
 
-### 2. 등록 학생 47명
+### 2. 등록 학생 46명
 
-[블루 아카이브 일본판이 처음 문을 연 2021년 2월 4일](https://www.4gamer.net/games/519/G051983/20210125121/)에 등장한 [학생 45명](https://bluearchive.wiki/wiki/Characters)에 **나기사와 아로나**를 더해 현재 **47명**이 모모톡톡에 함께해요.
+[블루 아카이브 일본판이 출시된 2021년 2월 4일](https://www.4gamer.net/games/519/G051983/20210125121/)에 플레이할 수 있었던 [학생 45명](https://bluearchive.wiki/wiki/Characters)과 처음부터 함께하는 **아로나**까지 총 **46명**이에요.
 
 프라나는 2주년 업데이트에 다시 합류할 예정이에요. 이전 버전에서 프라나를 보유했거나 조각을 모았다면 그 기록은 그대로 남아요.
 
@@ -71,7 +71,7 @@
     <tr><td align="center"><img src="media/schools/abydos.svg" width="44" alt="아비도스 로고"><br><strong>아비도스</strong><br><sub>5명</sub></td><td><kbd>노노미</kbd> <kbd>세리카</kbd> <kbd>시로코</kbd> <kbd>아야네</kbd> <kbd>호시노</kbd></td></tr>
     <tr><td align="center"><img src="media/schools/gehenna.svg" width="44" alt="게헨나 로고"><br><strong>게헨나</strong><br><sub>13명</sub></td><td><kbd>무츠키</kbd> <kbd>아루</kbd> <kbd>아카리</kbd> <kbd>이오리</kbd> <kbd>이즈미</kbd> <kbd>주리</kbd> <kbd>준코</kbd> <kbd>치나츠</kbd> <kbd>카요코</kbd> <kbd>하루나</kbd> <kbd>하루카</kbd> <kbd>후우카</kbd> <kbd>히나</kbd></td></tr>
     <tr><td align="center"><img src="media/schools/millennium.svg" width="44" alt="밀레니엄 로고"><br><strong>밀레니엄</strong><br><sub>13명</sub></td><td><kbd>네루</kbd> <kbd>마키</kbd> <kbd>스미레</kbd> <kbd>아스나</kbd> <kbd>아카네</kbd> <kbd>에이미</kbd> <kbd>우타하</kbd> <kbd>유우카</kbd> <kbd>카린</kbd> <kbd>코타마</kbd> <kbd>코토리</kbd> <kbd>하레</kbd> <kbd>히비키</kbd></td></tr>
-    <tr><td align="center"><img src="media/schools/trinity.svg" width="44" alt="트리니티 로고"><br><strong>트리니티</strong><br><sub>10명</sub></td><td><kbd>나기사</kbd> <kbd>세리나</kbd> <kbd>스즈미</kbd> <kbd>시미코</kbd> <kbd>아이리</kbd> <kbd>요시미</kbd> <kbd>츠루기</kbd> <kbd>하나에</kbd> <kbd>하스미</kbd> <kbd>히후미</kbd></td></tr>
+    <tr><td align="center"><img src="media/schools/trinity.svg" width="44" alt="트리니티 로고"><br><strong>트리니티</strong><br><sub>9명</sub></td><td><kbd>세리나</kbd> <kbd>스즈미</kbd> <kbd>시미코</kbd> <kbd>아이리</kbd> <kbd>요시미</kbd> <kbd>츠루기</kbd> <kbd>하나에</kbd> <kbd>하스미</kbd> <kbd>히후미</kbd></td></tr>
     <tr><td align="center"><img src="media/schools/hyakkiyako.svg" width="44" alt="백귀야행 로고"><br><strong>백귀야행</strong><br><sub>3명</sub></td><td><kbd>츠바키</kbd> <kbd>치세</kbd> <kbd>피나</kbd></td></tr>
     <tr><td align="center"><img src="media/schools/shanhaijing.svg" width="44" alt="산해경 로고"><br><strong>산해경</strong><br><sub>2명</sub></td><td><kbd>사야</kbd> <kbd>슌</kbd></td></tr>
     <tr><td align="center"><img src="media/schools/schale.svg" width="44" alt="샬레 로고"><br><strong>샬레</strong><br><sub>1명</sub></td><td><kbd>아로나</kbd></td></tr>
@@ -92,7 +92,7 @@
 
 <p align="center">
   <a href="media/recruitment.png"><img src="media/recruitment.png" width="760" alt="학생 소개 배너와 확정학생 천장, 10회 모집 버튼이 있는 학생 모집 화면"></a><br>
-  <sub>3성 학생 18명의 소개 배너를 좌우로 넘겨 보세요. 배너를 누르면 청휘석을 쓰지 않고 학생 소개를 볼 수 있어요.</sub>
+  <sub>3성 학생 17명의 소개 배너를 좌우로 넘겨 보세요. 배너를 누르면 청휘석을 쓰지 않고 학생 소개를 볼 수 있어요.</sub>
 </p>
 
 #### 한 번 뽑으면 무엇이 나오나요?
@@ -109,7 +109,7 @@
 <table width="100%">
   <thead><tr><th width="122">상황</th><th>적용 규칙</th></tr></thead>
   <tbody>
-    <tr><td align="center"><strong>확정 모집</strong></td><td>누적 <strong>200회마다</strong> 등급과 관계없이 완성 학생 한 명이 확정돼요. 모집 대상 47명의 확률은 같고, 보유 학생도 다시 나올 수 있어요. 중간에 완성 학생을 얻어도 누적 횟수는 유지돼요.</td></tr>
+    <tr><td align="center"><strong>확정 모집</strong></td><td>누적 <strong>200회마다</strong> 등급과 관계없이 완성 학생 한 명이 확정돼요. 일반 모집과 천장 모두 아로나를 포함한 46명을 같은 확률로 뽑아요. 보유 학생도 다시 나올 수 있고, 중간에 완성 학생을 얻어도 누적 횟수는 유지돼요.</td></tr>
     <tr><td align="center"><strong>조각 50개</strong></td><td>캐릭터 선택에서 직접 해금해요. 해금하지 않고 50개를 보관해도 돼요.</td></tr>
     <tr><td align="center"><strong>조각 전환</strong></td><td>50개를 넘는 조각과 이미 보유한 학생의 조각은 1개당 청휘석 5개로 바뀌어요.</td></tr>
     <tr><td align="center"><strong>완성 학생</strong></td><td>신규 학생의 보관 조각은 모두 청휘석으로 전환돼요. 보유한 학생을 다시 뽑으면 청휘석 50개를 받아요.</td></tr>
@@ -176,12 +176,12 @@
 
 ### 첫 1년의 학생 출시 계획
 
-첫해 목표는 **블루 아카이브 일본판 2주년에 등장한 미카까지** 추가하는 거예요. 일본판에 처음 등장한 순서로 여섯 번에 걸쳐 44명을 추가하면 현재 47명에서 **91명**으로 늘어나요. 시점과 명단은 제작 상황에 따라 달라질 수 있어요.
+첫해 목표는 **블루 아카이브 일본판 2주년에 등장한 미카까지** 추가하는 거예요. 일본판에 처음 등장한 순서로 여섯 번에 걸쳐 44명을 추가하면 현재 46명에서 **90명**으로 늘어나요. 시점과 명단은 제작 상황에 따라 달라질 수 있어요.
 
 <p align="center">
   <a href="media/year-one.webp"><picture>
     <source media="(max-width: 680px)" srcset="media/year-one-mobile.webp">
-    <img src="media/year-one.webp" width="100%" alt="모모톡톡 첫해 학생 출시 계획안. 출시 후 두 달씩 6명, 6명, 9명, 7명, 7명, 9명을 추가해 47명에서 91명으로 늘리는 것이 목표예요. 회차별 후보는 아래 표에서 확인할 수 있어요.">
+    <img src="media/year-one.webp" width="100%" alt="모모톡톡 첫해 학생 출시 계획안. 출시 후 두 달씩 6명, 6명, 9명, 7명, 7명, 9명을 추가해 46명에서 90명으로 늘리는 것이 목표예요. 회차별 후보는 아래 표에서 확인할 수 있어요.">
   </picture></a><br>
   <sub>노란 이름은 카드 속 학생이에요. 마지막 카드의 주인공은 실루엣으로 남겨 뒀어요.</sub>
 </p>
