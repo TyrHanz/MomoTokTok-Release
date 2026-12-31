@@ -4,11 +4,11 @@
 
 <div align="center">
 
-**블루 아카이브 학생 48명과 함께 타자 치는 Windows 데스크톱 펫**
+**블루 아카이브 학생 47명과 함께 타자 치는 Windows 데스크톱 펫**
 
 <p>
-  <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.0/MomoTokTok-1.0.0-Windows.zip"><img src="media/download.svg" width="278" alt="모모톡톡 v1.0.0 Windows ZIP 바로 다운로드"></a><br>
-  <sub><strong>v1.0.0</strong> · 54.7 MiB · 설치 없이 실행 · <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/latest">최신 릴리즈</a></sub>
+  <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.1/MomoTokTok-1.0.1-Windows.zip"><img src="media/download.svg" width="278" alt="모모톡톡 v1.0.1 Windows ZIP 바로 다운로드"></a><br>
+  <sub><strong>v1.0.1</strong> · 59.4 MiB · 설치 없이 실행 · <a href="https://github.com/TyrHanz/MomoTokTok-Release/releases/latest">최신 릴리즈</a></sub>
 </p>
 
 <p>
@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="#프로그램-소개"><img src="media/contents/about.svg" width="48%" alt="01 프로그램 소개"></a>
-  <a href="#2-등록-학생-48명"><img src="media/contents/students.svg" width="48%" alt="02 등록 학생 48명"></a><br>
+  <a href="#2-등록-학생-47명"><img src="media/contents/students.svg" width="48%" alt="02 등록 학생 47명"></a><br>
   <a href="#3-학생-모집-안내"><img src="media/contents/recruit.svg" width="48%" alt="03 학생 모집 안내"></a>
   <a href="#4-타이핑-기록"><img src="media/contents/records.svg" width="48%" alt="04 타이핑 기록"></a><br>
   <a href="#설치-방법"><img src="media/contents/install.svg" width="48%" alt="05 설치 방법"></a>
@@ -53,13 +53,15 @@
   </tbody>
 </table>
 
-**일반 설정**에서 매일 보유 학생 중 한 명을 무작위로 고르거나 책상을 좌우로 뒤집을 수 있어요. 양손을 번갈아 움직이거나 전체 화면에서 자동으로 숨기는 옵션도 있어요.
+**일반 설정**에서 매일 보유 학생 중 한 명을 무작위로 고르거나 책상을 좌우로 뒤집을 수 있어요. 양손을 번갈아 움직이거나 전체 화면에서 자동으로 숨기는 옵션도 있어요. 화면 상단에서 **작게·보통·크게** 중 하나를 고르면 창과 글자 크기가 함께 바뀌어요.
 
-<a name="학생-48명"></a>
+<a name="학생-47명"></a>
 
-### 2. 등록 학생 48명
+### 2. 등록 학생 47명
 
-[블루 아카이브 일본판이 처음 문을 연 2021년 2월 4일](https://www.4gamer.net/games/519/G051983/20210125121/)에 만날 수 있었던 [학생 45명](https://bluearchive.wiki/wiki/Characters) 전원을 구현했어요. 여기에 **나기사·아로나·프라나**가 합류해 모모톡톡의 첫 버전에는 총 **48명**이 등장해요.
+[블루 아카이브 일본판이 처음 문을 연 2021년 2월 4일](https://www.4gamer.net/games/519/G051983/20210125121/)에 등장한 [학생 45명](https://bluearchive.wiki/wiki/Characters)에 **나기사와 아로나**를 더해 현재 **47명**이 모모톡톡에 함께해요.
+
+프라나는 2주년 업데이트에 다시 합류할 예정이에요. 이전 버전에서 프라나를 보유했거나 조각을 모았다면 그 기록은 그대로 남아요.
 
 학생마다 머리 모양과 헤일로, 옷과 소품을 작은 책상에 맞춰 그렸어요. 기본 자세와 왼손·오른손·양손을 내린 자세까지 한 명당 네 가지 모습으로 움직여요. 호시노 옆에는 고래 베개가, 네루 옆에는 아케이드 스틱이 놓여 있어요. **캐릭터 선택**에서 전체·보유·미해금으로 나눠 볼 수 있어요.
 
@@ -72,7 +74,7 @@
     <tr><td align="center"><img src="media/schools/trinity.svg" width="44" alt="트리니티 로고"><br><strong>트리니티</strong><br><sub>10명</sub></td><td><kbd>나기사</kbd> <kbd>세리나</kbd> <kbd>스즈미</kbd> <kbd>시미코</kbd> <kbd>아이리</kbd> <kbd>요시미</kbd> <kbd>츠루기</kbd> <kbd>하나에</kbd> <kbd>하스미</kbd> <kbd>히후미</kbd></td></tr>
     <tr><td align="center"><img src="media/schools/hyakkiyako.svg" width="44" alt="백귀야행 로고"><br><strong>백귀야행</strong><br><sub>3명</sub></td><td><kbd>츠바키</kbd> <kbd>치세</kbd> <kbd>피나</kbd></td></tr>
     <tr><td align="center"><img src="media/schools/shanhaijing.svg" width="44" alt="산해경 로고"><br><strong>산해경</strong><br><sub>2명</sub></td><td><kbd>사야</kbd> <kbd>슌</kbd></td></tr>
-    <tr><td align="center"><img src="media/schools/schale.svg" width="44" alt="샬레 로고"><br><strong>샬레</strong><br><sub>2명</sub></td><td><kbd>아로나</kbd> <kbd>프라나</kbd></td></tr>
+    <tr><td align="center"><img src="media/schools/schale.svg" width="44" alt="샬레 로고"><br><strong>샬레</strong><br><sub>1명</sub></td><td><kbd>아로나</kbd></td></tr>
   </tbody>
 </table>
 
@@ -84,18 +86,20 @@
   <img src="media/guide.webp" width="100%" alt="첫 학생 선택 → 타이핑으로 청휘석 모으기 → 10회 모집">
 </p>
 
-1. **첫 학생 선택**　처음 받은 청휘석으로 원하는 학생 한 명을 직접 골라요.
+1. **함께할 학생 고르기**　아로나는 처음부터 함께해요. **캐릭터 선택**에서 처음 받은 청휘석 1,200개로 원하는 학생 한 명을 더 고르세요. 첫 선택을 마치면 10회 모집이 열려요.
 2. **청휘석 모으기**　키를 한 번 누를 때마다 **15% 확률**로 청휘석을 얻어요. 한 번에 받는 양은 1개, 2개, 3개, 5개 또는 10개예요. 길게 눌러 생긴 반복 입력과 마우스 클릭은 제외해요. 타이핑만으로 1,200개를 모으려면 평균 약 **5,165타**가 필요해요.
 3. **10회 모집**　책상 옆 **☰ → 학생 모집 → 10회 모집**을 눌러요. 10회 모집권이 있으면 한 장을 먼저 쓰고, 없으면 청휘석 **1,200개**를 사용해요.
 
 <p align="center">
-  <a href="media/recruitment.png"><img src="media/recruitment.png" width="550" alt="학생 모집 화면의 누적 횟수와 3성 확정 천장, 10회 모집 버튼"></a><br>
-  <sub>v1.0.0 학생 모집 화면 · 타수와 보유량은 예시입니다.</sub>
+  <a href="media/recruitment.png"><img src="media/recruitment.png" width="760" alt="학생 소개 배너와 3성 확정 천장, 10회 모집 버튼이 있는 학생 모집 화면"></a><br>
+  <sub>3성 학생 18명의 소개 배너를 좌우로 넘겨 보세요. 배너를 누르면 청휘석을 쓰지 않고 학생 소개를 볼 수 있어요.</sub>
 </p>
 
 #### 한 번 뽑으면 무엇이 나오나요?
 
-일반 모집 한 번에 **완성 학생 3%**, <strong>학생 조각 97%</strong>예요. 3성 완성 학생이 나올 확률은 <strong>1.125%</strong>로, 완성 학생 3%에 포함돼요. 10회 모두 조각이 나오거나 한 번에 3성 학생이 여러 명 나올 수도 있어요.
+일반 모집 1회 기준으로 **완성 학생은 3%**, **학생 조각은 97%** 확률로 나와요. 3성 완성 학생이 나올 확률은 약 **1.149%**로, 완성 학생 3%에 포함돼요. 10회 모두 조각이 나오거나 한 번에 3성이 여러 명 나올 수도 있어요.
+
+**봉투 뒤로 보라색 빛이 보이면 완성 학생이 한 명 이상 있어요.** 처음부터 보라색일 수도 있고, 봉투를 누른 뒤 파란색에서 보라색으로 바뀔 수도 있어요. 1성부터 3성까지, 처음 만나는 학생과 이미 보유한 학생 모두 보라색으로 표시돼요. 3성이 나오면 결과 화면에 **3성 포함**이 따로 표시돼요.
 
 <p align="center">
   <img src="media/pyroxene.svg" width="400" alt="청휘석을 획득했을 때 1개 58.9%, 2개 30%, 3개 10%, 5개 1%, 10개 0.1%">
@@ -116,21 +120,21 @@
 
 ### 4. 타이핑 기록
 
-책상 옆 **☰ → 타이핑 기록**에서 오늘 가장 바빴던 시간과 왼손·오른손 사용 비율을 확인해 보세요. 아래는 같은 예시 기록을 네 탭에서 본 모습이에요. 이미지를 누르면 크게 볼 수 있어요.
+책상 옆 **☰ → 타이핑 기록**에서 기록부를 열고 달성한 타수 보상을 받아 보세요. 아직 목표에 도달하지 못한 보상은 회색으로 흐리게 보여요. 아래 화면을 누르면 각 탭의 예시를 크게 볼 수 있어요.
 
 <p align="center">
-  <a href="media/typing-summary.png"><img src="media/typing-summary.png" width="48%" alt="요약 화면에서 최근 7일 타수, 시간대별 활동, 왼손 46%와 오른손 54%를 확인하는 예시"></a>
-  <a href="media/typing-calendar.png"><img src="media/typing-calendar.png" width="48%" alt="달력에서 최근 20주의 날짜별 타수를 색으로 구분하고 하루 기록을 비교하는 예시"></a><br>
-  <a href="media/typing-record.png"><img src="media/typing-record.png" width="48%" alt="기록부에서 누적 100만 타 보상과 타이핑 랭크를 확인하는 예시"></a>
+  <a href="media/typing-record.png"><img src="media/typing-record.png" width="48%" alt="기록부에서 누적 타수 보상과 타이핑 랭크를 확인하는 예시"></a>
+  <a href="media/typing-summary.png"><img src="media/typing-summary.png" width="48%" alt="요약 화면에서 최근 7일 타수, 시간대별 활동, 왼손과 오른손 사용 비율을 확인하는 예시"></a><br>
+  <a href="media/typing-calendar.png"><img src="media/typing-calendar.png" width="48%" alt="달력에서 최근 20주의 날짜별 타수를 색으로 구분하고 하루 기록을 비교하는 예시"></a>
   <a href="media/typing-gems.png"><img src="media/typing-gems.png" width="48%" alt="청휘석 탭에서 오늘과 누적 타이핑 획득량, 보유량, 최근 7일 획득 내역을 보는 예시"></a>
 </p>
 
 <table width="100%">
   <thead><tr><th width="92">탭</th><th>확인할 수 있는 기록</th></tr></thead>
   <tbody>
+    <tr><td align="center"><strong>기록부</strong></td><td>타이핑 랭크와 다음 목표를 확인하고, 달성한 단계의 보상을 받을 수 있어요.</td></tr>
     <tr><td align="center"><strong>요약</strong></td><td>오늘과 최근 7일의 타수, 시간대별 활동, 양손 사용 비율을 보여줘요.</td></tr>
     <tr><td align="center"><strong>달력</strong></td><td>최근 20주 중 하루를 고르면 전날과 지난주 같은 요일의 타수를 비교할 수 있어요.</td></tr>
-    <tr><td align="center"><strong>기록부</strong></td><td>타이핑 랭크와 다음 목표를 확인하고, 달성한 단계의 보상을 받을 수 있어요.</td></tr>
     <tr><td align="center"><strong>청휘석</strong></td><td>오늘과 누적 타이핑 획득량, 최근 7일 내역, 현재 잔액을 보여줘요. 첫 지급분·기록부 보상·조각 전환분은 타이핑 획득량에서 제외해요.</td></tr>
   </tbody>
 </table>
@@ -145,10 +149,18 @@
 
 **Windows 10·11**에서 사용할 수 있어요. .NET Framework 4.8을 권장해요.
 
-1. [Windows용 ZIP 내려받기](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.0/MomoTokTok-1.0.0-Windows.zip)를 눌러요. GitHub 계정은 필요 없어요.
+1. [Windows용 ZIP 내려받기](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.1/MomoTokTok-1.0.1-Windows.zip)를 눌러요. GitHub 계정은 필요 없어요.
 2. 받은 파일을 우클릭한 뒤 **압축 풀기**를 선택해요. 문서 폴더처럼 내 계정이 파일을 저장할 수 있는 곳에 폴더째 풀어 주세요.
 3. 압축을 푼 폴더에서 `MomoTokTok.exe`를 실행해요. 실행 파일과 그림이 들어 있는 폴더를 함께 두세요.
-4. **캐릭터 선택**에서 첫 학생을 고른 뒤 키보드를 눌러 보세요. 학생의 팔이 움직이고 책상 위 타수가 올라가면 준비가 끝났어요.
+4. 처음 실행하면 다섯 장의 **사용 가이드**가 열려요. 좌우로 넘기거나 아래 점을 눌러 이동해요. 가이드를 마치거나 건너뛴 뒤 **캐릭터 선택**에서 아로나와 함께할 학생을 한 명 더 고르세요.
+5. 키보드를 눌러 보세요. 학생이 양팔을 움직이고 책상 위 타수가 올라가면 준비가 끝났어요.
+
+가이드에서 타수 전환, 캐릭터 선택, 청휘석 획득 확률, 모집 봉투, 기록부와 설정을 직접 눌러 보세요. 체험 중에는 청휘석이나 모집권이 사용되지 않아요. **☰ → 일반 설정 → 사용 가이드**에서 언제든 다시 열 수 있어요.
+
+<p align="center">
+  <a href="media/usage-start.png"><img src="media/usage-start.png" width="48%" alt="아로나와 함께 오늘과 전체 타수를 바꾸는 첫 화면"></a>
+  <a href="media/usage-desk.png"><img src="media/usage-desk.png" width="48%" alt="기록부와 일반 설정을 번갈아 살펴보는 마지막 화면"></a>
+</p>
 
 > 학생이 보이지 않으면 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd>을 눌러 보세요. 작업 표시줄의 숨겨진 아이콘에서 모모톡톡을 두 번 눌러도 돼요.
 
@@ -158,12 +170,12 @@
 
 ### 첫 1년의 학생 출시 계획
 
-첫해 목표안은 **블루 아카이브 일본판 2주년의 미카까지**예요. 일본판에 처음 등장한 순서로 44명을 여섯 번에 나누면 현재 48명에서 **92명**으로 늘어나요. 시점과 명단은 아직 확정 전이며 제작 상황에 따라 달라질 수 있어요.
+첫해 목표는 **블루 아카이브 일본판 2주년에 등장한 미카까지** 추가하는 거예요. 일본판에 처음 등장한 순서로 여섯 번에 걸쳐 44명을 추가하면 현재 47명에서 **91명**으로 늘어나요. 시점과 명단은 제작 상황에 따라 달라질 수 있어요.
 
 <p align="center">
   <a href="media/year-one.webp"><picture>
     <source media="(max-width: 680px)" srcset="media/year-one-mobile.webp">
-    <img src="media/year-one.webp" width="100%" alt="모모톡톡 첫해 학생 출시 계획안. 출시 후 두 달씩 6명, 6명, 9명, 7명, 7명, 9명을 추가해 48명에서 92명으로 늘리는 것이 목표예요. 회차별 후보는 아래 표에서 확인할 수 있어요.">
+    <img src="media/year-one.webp" width="100%" alt="모모톡톡 첫해 학생 출시 계획안. 출시 후 두 달씩 6명, 6명, 9명, 7명, 7명, 9명을 추가해 47명에서 91명으로 늘리는 것이 목표예요. 회차별 후보는 아래 표에서 확인할 수 있어요.">
   </picture></a><br>
   <sub>노란 이름은 카드 속 학생이에요. 마지막 카드의 주인공은 실루엣으로 남겨 뒀어요.</sub>
 </p>
@@ -211,7 +223,7 @@
 
 - **업데이트 확인**　앱을 켤 때와 이후 6시간마다 GitHub에서 새 버전을 확인해요. **일반 설정 → 업데이트 확인**에서 직접 확인하거나 자동 확인을 끌 수 있어요.
 - **설치 후 재시작**　변경 내용을 읽고 원하는 때에 설치하세요. 기존 설정과 수집 기록은 유지돼요.
-- **파일 검증**　앱은 서명된 업데이트 정보와 ZIP의 SHA-256을 확인해요. Windows 실행 파일에는 별도 코드 서명이 없어요. [v1.0.0 검증값](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.0/MomoTokTok-1.0.0-Windows.zip.sha256)
+- **파일 검증**　앱은 서명된 업데이트 정보와 ZIP의 SHA-256을 확인해요. Windows 실행 파일에는 별도 코드 서명이 없어요. [v1.0.1 검증값](https://github.com/TyrHanz/MomoTokTok-Release/releases/download/v1.0.1/MomoTokTok-1.0.1-Windows.zip.sha256)
 
 [최신 버전 받기](https://github.com/TyrHanz/MomoTokTok-Release/releases/latest) · [버전별 변경 내역](https://github.com/TyrHanz/MomoTokTok-Release/releases)
 
